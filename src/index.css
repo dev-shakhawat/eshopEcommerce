@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+
+@theme{
+    /*    color  */
+    --color-brand: #FF624C;
+    --color-primary: #303030;
+    --color-secondery: #979797;
+    --color-tertary: #CBCBCB;
+
+
+    /*    font */
+    --font-montserrat: 'Montserrat', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+
+
+    --animate-notify: notify .4s ease-in-out alternate;
+    --animate-switchleft: switchleft .4s ease-in-out;
+    @keyframes notify {
+      0%{
+        opacity: 0.3;
+
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes switchleft {
+      0%{
+        right: 5px;
+      }
+      100% {
+        left: 5px;
+      }
+    }
+}
+
+
+/* common css */
+::-webkit-scrollbar {
+    @apply hidden
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-tertary
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-brand rounded-[10px]
+}
+
+.commonHead {
+    @apply font-poppins font-semibold text-base md:text-xl  lg:text-2xl 2xl:text-4xl text-primary leading-[46px]
+}
+.cmnHeadTwo{
+  @apply font-poppins font-semibold 2xl:text-[36px] xl:text-[32px] lg:text-[30px] md:text-[28px] sm:text-[26px] text-xl  2xl:leading-[46px]    
+}
+.commonPara {
+    @apply font-montserrat font-normal text-[13px] md:text-base lg:text-xl lg:leading-7.5
+}
+
+.commonButton{
+  @apply py-1 md:py-2 lg:py-3 xl:py-4 px-4 md:px-6 lg:px-8 xl:px-10 bg-brand rounded-[5px] md:rounded-[10px]  font-montserrat font-bold  text-[14px] md:text-base lg:text-[18px] xl:text-xl leading-[30px] text-white cursor-pointer    
+}
+
+
+/*   header css   */
+.navLink {
+    @apply cursor-pointer flex gap-1 md:gap-2 items-center font-montserrat text-white text-[12px] lg:text-base lg:leading-[24px] font-medium md:font-bold
+}
+
+
+/* footer css */
+.footerHead {
+    @apply font-poppins font-semibold text-base lg:text-xl leading-[30px]  pb-3  lg:pb-6 
+}
+.footlinks {
+    @apply  font-montserrat text-[13px] lg:text-base lg:leading-[24px]
+}
+.checkoutButtons{
+    @apply font-poppins font-semibold text-[24px]  leading-[30px] duration-300  cursor-pointer
+}
+
+/* blog */
+.blogCategory{
+  @apply font-montserrat font-normal text-base leading-6 text-white pb-3 border-b border-[#646464] cursor-pointer  
+}
+
+.blogTag{
+  @apply font-montserrat font-normal text-sm leading-5 text-[#303030] py-3 px-4 rounded-[5px] bg-white  cursor-pointer 
+}
+
+/* price chooser */ 
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #FF624C;
+  cursor: pointer;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  pointer-events: auto;
+
+}
+
+.slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #FF624C;
+  cursor: pointer;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  pointer-events: auto;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* product details */
+
+.detlOptionHead{
+  @apply font-poppins 2xl:w-[170px] xl:w-[150px] lg:w-[130px] md:w-[110px] w-[90px] font-semibold 2xl:text-xl lg:text-base md:text-sm text-xs leading-[30px]
+}
+.detlOption{
+  @apply font-montserrat font-normal 2xl:text-xl lg:text-base md:text-sm text-xs  leading-[30px]
+}
+.thumbnailimage .slick-active.slick-current{
+  border: 1px solid #FF624C;
+  overflow: hidden; 
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+/* cart */
+.acrtTableHead{
+  @apply uppercase font-montserrat 2xl:font-bold md:font-semibold font-medium xl:text-base md:text-sm text-xs leading-[24px] text-primary 
+}
+.cartButton{
+  @apply text-center font-poppins font-semibold text-primary 2xl:text-xl lg:text-base md:text-sm text-xs leading-[30px] 2xl:py-4 xl:py-3 md:py-2 py-1   2xl:px-10 xl:px-8 md:px-6 px-4  hover:text-white hover:bg-brand rounded-[10px] duration-300
+}
